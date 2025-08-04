@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">✨ Creating bugs since 2024<br>📚 I'm currently learning AI/ML and cybersecurity<br>🎯 Goals: hot become a AI engineer</p>
+<p align="left">✨ Creating bugs since 2023<br>📚 I'm currently learning AI/ML and cybersecurity<br>🎯 Goals: hot become a AI engineer</p>
 
 ###
 
